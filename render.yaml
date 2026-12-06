@@ -9,8 +9,10 @@ services:
         sync: false
       - key: AT_TOKEN
         generateValue: true
+      - key: AI_BASE_URL
+        value: https://generativelanguage.googleapis.com/v1beta/openai/
       - key: AT_MODEL
-        value: gpt-4.1-mini
+        value: gemini-2.5-flash
       - key: AT_RATE_LIMIT_PER_MIN
         value: "30"
       - key: AT_CORS_ORIGINS
