@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: at-ai-ultimate-server
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: AI_API_KEY
+        sync: false
+      - key: AT_TOKEN
+        generateValue: true
+      - key: AT_MODEL
+        value: gpt-4.1-mini
+      - key: AT_RATE_LIMIT_PER_MIN
+        value: "30"
+      - key: AT_CORS_ORIGINS
+        value: "*"
